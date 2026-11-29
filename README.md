@@ -2,7 +2,7 @@
 
 🇬🇧 English · [🇵🇹 Português](README.pt.md)
 
-Software engineering student at ISEP. This repository gathers **14 academic projects** from my path — a vocational course (PAP), the CTESP in Agile Software Development and the BSc in Computer Engineering (LEI) — covering backend and desktop applications, web, databases, DevOps, networks and low-level programming. Most were built in teams using Scrum. It also links to a living personal project, [FoodLister](#personal-projects), which keeps evolving in its own repository.
+Software engineering student at ISEP. This repository gathers **14 academic projects** from my path — a vocational course (PAP), the CTESP in Agile Software Development and the BSc in Computer Engineering (LEI) — covering backend and desktop applications, web, databases, DevOps, networks and low-level programming. Most were built in teams using Scrum. It also links to living personal projects, such as [FoodLister](#personal-projects) and [kaizen-flow](#personal-projects), which keep evolving in their own repositories.
 
 ## Start here
 | If you care about… | Look at |
@@ -13,6 +13,7 @@ Software engineering student at ISEP. This repository gathers **14 academic proj
 | Agile practice (Scrum artefacts, UAT) | [Feira-And-Office](https://github.com/BMSaiko/Feira-And-Office) |
 | Networking | [airport-campus-network](https://github.com/BMSaiko/airport-campus-network) |
 | A personal, evolving full-stack product (Next.js, Supabase, Stripe, PWA) | [FoodLister](https://github.com/BMSaiko/FoodLister) |
+| Developer tooling for coding agents (workflow, CLI, usage analytics, CI) | [kaizen-flow](https://github.com/BMSaiko/kaizen-flow) |
 | Databases (Oracle PL/SQL, SQL Server, MySQL) | [plant-floor-management](https://github.com/BMSaiko/plant-floor-management), [Feira-And-Office](https://github.com/BMSaiko/Feira-And-Office), [project-proposals-platform](https://github.com/BMSaiko/project-proposals-platform) |
 
 ## Skills across the projects
@@ -58,6 +59,7 @@ Maintained in their own repositories and updated over time, so they are linked h
 | Project | Stack | Summary |
 |---|---|---|
 | [FoodLister](https://github.com/BMSaiko/FoodLister) · [live demo](https://food-lister.vercel.app/) | Next.js 15 · React 19 · TypeScript · Supabase · Stripe · PWA | Restaurant discovery and shared lists with collaboration, reviews, subscriptions, push notifications and AI-assisted marketing; CI with GitHub Actions and a Jest test suite |
+| [kaizen-flow](https://github.com/BMSaiko/kaizen-flow) · [npm](https://www.npmjs.com/package/kaizen-flow) | Python · Node.js · GitHub Actions | Workflow for coding agents (Claude Code, Codex CLI and any harness that reads `AGENTS.md`): Super Prompts (user stories in 8 fixed sections), the michi execution cycle with gates and a reflect step, and local usage analysis of tokens and cost; stdlib only, no telemetry |
 | [ShopRobot](https://github.com/BMSaiko/shoprobot) (private repository) | Java 21 · Oracle PL/SQL · RISC-V assembly | Warehouse robots in a shopping centre: ESINF data structures, LAPR3 persistence on Oracle, BDDAD modelling and ARQCP assembly (ISEP 2026/27, in progress) |
 
 Each academic folder has a `README.md` (English) and `README.pt.md` (Portuguese) with context, my contribution (where it can be told apart from the team's), features, structure and how to run.

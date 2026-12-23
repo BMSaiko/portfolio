@@ -17,7 +17,7 @@ Software engineering student at ISEP. This repository gathers **14 academic proj
 | Databases (Oracle PL/SQL, SQL Server, MySQL) | [plant-floor-management](https://github.com/BMSaiko/plant-floor-management), [Feira-And-Office](https://github.com/BMSaiko/Feira-And-Office), [project-proposals-platform](https://github.com/BMSaiko/project-proposals-platform) |
 
 ## Skills across the projects
-- **Languages:** Java, C#, C, PHP, SQL/PL-SQL, Python, RISC-V/x86 Assembly, JavaScript/TypeScript, HTML/CSS.
+- **Languages:** Java, C#, C, PHP, SQL/PL-SQL, Rust, Python, RISC-V/x86 Assembly, JavaScript/TypeScript, HTML/CSS.
 - **Frameworks & tools:** Next.js/React, Supabase, JavaFX, WPF, ASP.NET Core, Laravel, Entity Framework, Maven, Gradle, JUnit, xUnit, ANTLR4, EAPLI.
 - **Practices:** Scrum, DDD, unit testing, UML/PlantUML documentation, CI/CD (Jenkins, SonarQube, Docker), Git.
 - **Networks:** VLAN/STP/OSPF, DHCP/DNS/VoIP/NAT/ACLs on Cisco Packet Tracer.
@@ -59,7 +59,7 @@ Maintained in their own repositories and updated over time, so they are linked h
 | Project | Stack | Summary |
 |---|---|---|
 | [FoodLister](https://github.com/BMSaiko/FoodLister) · [live demo](https://food-lister.vercel.app/) | Next.js 15 · React 19 · TypeScript · Supabase · Stripe · PWA | Restaurant discovery and shared lists with collaboration, reviews, subscriptions, push notifications and AI-assisted marketing; CI with GitHub Actions and a Jest test suite |
-| [kaizen-flow](https://github.com/BMSaiko/kaizen-flow) · [npm](https://www.npmjs.com/package/kaizen-flow) | Python · Node.js · GitHub Actions | Workflow for coding agents (Claude Code, Codex CLI and any harness that reads `AGENTS.md`): Super Prompts (user stories in 8 fixed sections), the michi execution cycle with gates and a reflect step, and local usage analysis of tokens and cost; stdlib only, no telemetry |
+| [kaizen-flow](https://github.com/BMSaiko/kaizen-flow) | Rust · GitHub Actions | Workflow for coding agents, in a single Rust binary (`kf`): Super Prompts (user stories in 8 fixed sections), the michi execution cycle with gates and a reflect step, and local analysis of tokens and cost; no telemetry |
 | [ShopRobot](https://github.com/BMSaiko/shoprobot) (private repository) | Java 21 · Oracle PL/SQL · RISC-V assembly | Warehouse robots in a shopping centre: ESINF data structures, LAPR3 persistence on Oracle, BDDAD modelling and ARQCP assembly (ISEP 2026/27, in progress) |
 
 Each academic folder has a `README.md` (English) and `README.pt.md` (Portuguese) with context, my contribution (where it can be told apart from the team's), features, structure and how to run.

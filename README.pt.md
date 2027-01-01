@@ -60,6 +60,7 @@ Mantidos nos seus próprios repositórios e atualizados ao longo do tempo, por i
 |---|---|---|
 | [FoodLister](https://github.com/BMSaiko/FoodLister) · [demo](https://food-lister.vercel.app/) | Next.js 15 · React 19 · TypeScript · Supabase · Stripe · PWA | Descoberta de restaurantes e listas partilhadas com colaboração, avaliações, subscrições, notificações push e marketing assistido por IA; CI com GitHub Actions e suite de testes Jest |
 | [kaizen-flow](https://github.com/BMSaiko/kaizen-flow) | Rust · GitHub Actions | Workflow para agentes de código, num único binário em Rust (`kf`): Super Prompts (user stories em 8 secções fixas), ciclo michi com gates e passo de reflect, e análise local de tokens e custo; sem telemetria |
+| Gym (repositório privado) · [demo](https://bms-gym.vercel.app/) | Rust · Leptos · WebAssembly · PWA | Registo de treinos instalável e sem rede, com os dados só no telemóvel; testes no browser para o uso offline e o limite de tamanho |
 | [ShopRobot](https://github.com/BMSaiko/shoprobot) (repositório privado) | Java 21 · Oracle PL/SQL · assembly RISC-V | Robôs de armazém num centro comercial: estruturas de dados (ESINF), persistência em Oracle (LAPR3), modelação (BDDAD) e assembly (ARQCP) (ISEP 2026/27, em curso) |
 
 Cada pasta académica tem `README.md` (inglês) e `README.pt.md` (português) com contexto, a minha contribuição (quando é distinguível da equipa), funcionalidades, estrutura e como executar.
